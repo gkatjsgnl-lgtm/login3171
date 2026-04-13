@@ -1,0 +1,108 @@
+<!doctype html>
+<html>
+<head>
+    <title>20260407</title>   
+
+<style>
+h1{
+  color:yellow;
+}
+
+p{
+  font-size:30px;
+}
+
+.p_back {
+  text-align:center;
+  line-height:30px;
+  margin-top:-40px;
+  background-color:rgb(189, 113, 113);
+  color:white;
+}
+
+.p_back2{
+  font-size:30px;
+  font-weight:bold;
+  color:rgb(29, 29, 114);
+}
+
+/* 🔥 float 제거하고 정렬 수정 */
+ul {
+  width:350px;
+  margin: 0 auto;
+  padding: 0;
+  list-style-type:none;
+}
+
+ul li{
+  display: inline-block;
+  width:150px;
+  text-align:center;
+  margin:5px 0;
+}
+
+.id_title{
+  width:150px;
+}
+
+/* tooltip */
+.tooltip{
+  position: relative;
+}
+
+.tooltiptext{
+  visibility: hidden;
+  position: absolute;
+  z-index:1;
+  height: 60px;
+  width: 130px;
+  background-color:gray;
+  color:white;
+  font-size:12px;
+}
+
+.tooltip:hover .tooltiptext {
+  visibility:visible;
+}
+
+.id_title:hover .tooltiptext {
+  visibility: visible;
+}
+</style> 
+</head>
+
+<body>
+
+<h1>로그인</h1>
+
+<p class="p_back">
+    로그인하려면 아이디 패스워드를 넣으세요<br> 
+    &gt; 
+    <b><a href="https://www.syu.ac.kr" target="_blank;">삼육대학교</a></b>
+    &gt; &lt; /삼육대학교 &gt;
+</p>
+
+<ul>
+  <li class="id_title">
+    아이디
+    <span class="tooltiptext">아이디는 학번을 입력해주세요</span>
+  </li>
+
+  <li class="tooltip">
+    패스워드
+    <span class="tooltiptext">패스워드는 영어, 숫자, 특수기호</span>
+  </li>
+
+  <!-- 🔥 줄 맞추기 -->
+  <li><input type="text" name="userId"></li>
+  <li><input type="password" name="userpassword"></li>
+</ul>
+
+<br>
+
+<center>로그인을 하시려면 아이디와 패스워드를 넣어야 합니다</center>
+
+<p class="p_back2">& 앰퍼센트 ; 세미콜론</p>
+
+</body>
+</html>
